@@ -27,4 +27,4 @@ export default defineConfig([
       globals: { ...globals.browser, ...globals.mocha, cy: 'readonly', Cypress: 'readonly' },
     },
   },
-])
+]);
