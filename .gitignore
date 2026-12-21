@@ -16,7 +16,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -45,3 +44,4 @@ postgres_dev_data/
 # Cypress run output
 payment-dashboard/cypress/screenshots/
 payment-dashboard/cypress/videos/
+config.bat
